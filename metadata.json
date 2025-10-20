@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Image Styler",
+  "description": "Capture or upload a photo and transform it into one of twelve unique artistic styles using the Gemini Nano Banana model. Preserve your likeness while exploring creative new looks.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
